@@ -1,0 +1,35 @@
+{
+  "generation_prompt": "One friendly stylized cartoon courier, slightly oversized round head, four-head-high humanoid proportions, short cobalt hair, yellow hooded sweatshirt, blue shorts, red shoes, neutral symmetrical A pose full body. Straight arms spaced well away from torso, little mitten hands visible. Two legs clearly separated with feet forward and flat. No tail, no objects, no accessories, no base, no floor.",
+  "tasks": [
+    {
+      "task_type": "text_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T19:22:27.592Z",
+      "finish_time": "2026-12-30T19:23:32.968Z",
+      "family": "hd",
+      "texture": true,
+      "texture_quality": "standard",
+      "pbr": true,
+      "face_limit": 28000
+    },
+    {
+      "task_type": "rig_model",
+      "model_version": "v3.0-20260909",
+      "status": "success",
+      "create_time": "2026-12-30T19:24:45.976Z",
+      "finish_time": "2026-12-30T19:24:58.818Z",
+      "topology": "biped",
+      "spec": "mixamo"
+    },
+    {
+      "task_type": "retarget_model",
+      "model_version": "default",
+      "status": "success",
+      "create_time": "2026-12-30T19:25:07.661Z",
+      "finish_time": "2026-12-30T19:25:12.095Z",
+      "motion_source": "preset",
+      "motion_id": "preset:biped:idle"
+    }
+  ]
+}
